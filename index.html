@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Masud Rana — iOS Software Engineer</title>
+  <meta name="description" content="Md. Masud Rana — iOS Software Engineer with 4+ years building enterprise SwiftUI & UIKit apps for Apple-scale retail operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨🏽‍💻</text></svg>" />
+</head>
+<body>
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand">MR<span>.</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="Md_Masud_Rana_CV.pdf" download>Resume</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 7a5 5 0 100 10 5 5 0 000-10zM12 1v2m0 18v2M4.2 4.2l1.4 1.4m12.8 12.8l1.4 1.4M1 12h2m18 0h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      </button>
+      <button class="nav__burger" id="navBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner reveal">
+        <p class="hero__eyebrow">iOS Software Engineer · Dhaka, Bangladesh</p>
+        <h1 class="hero__title">Md. Masud Rana</h1>
+        <p class="hero__lead">
+          I build <strong>enterprise SwiftUI &amp; UIKit apps</strong> that run on
+          <strong>35,000+ devices</strong> — from Apple's internal retail tooling to
+          modular, well-tested architectures.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="Md_Masud_Rana_CV.pdf" download class="btn btn--ghost btn--icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            Download CV
+          </a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <ul class="hero__stats">
+          <li><span>4+</span>Years of iOS</li>
+          <li><span>35K+</span>Devices served</li>
+          <li><span>750+</span>Tests written</li>
+          <li><span>6</span>Features shipped E2E</li>
+        </ul>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">01</span>
+          <h2>About</h2>
+        </div>
+        <div class="about reveal">
+          <p class="about__summary">
+            iOS Software Engineer with <strong>4+ years</strong> of experience developing enterprise 
+            iOS applications using SwiftUI and UIKit. Contributed to <strong>Apple's internal retail 
+            application, used across 35,000+ devices, as an Independent Contractor</strong> through Softzino Technologies. 
+            Skilled in <strong>modular Tuist/SPM architecture</strong>, MVVM, Swift Concurrency, 
+            Combine/RxSwift and Observation, and in data and networking layers with 
+            <strong>Core Data, SwiftData, Moya and Alamofire</strong>. 
+            Focused on <strong>secure networking</strong> (certificate pinning, OAuth 2.0 SSO), 
+            <strong>jailbroken device detection, localization</strong>, Apple HIG-compliant UI, 
+            <strong>accessibility</strong>, and unit/UI testing.
+          </p>
+          <div class="about__cards">
+            <div class="about__card"><h3>Architecture</h3><p>Modular Tuist/SPM, MVVM, Clean Architecture, SOLID, protocol-oriented design.</p></div>
+            <div class="about__card"><h3>Modern Swift</h3><p>Swift Concurrency, Observation (@Observable), Combine &amp; RxSwift interop.</p></div>
+            <div class="about__card"><h3>Secure &amp; Tested</h3><p>Certificate pinning, OIDC SSO, VoiceOver, Dynamic Type, 750+ tests.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">02</span>
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">03</span>
+          <h2>Personal Projects</h2>
+        </div>
+        <div class="projects" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">04</span>
+          <h2>Technical Skills</h2>
+        </div>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education / Awards / Certs -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">05</span>
+          <h2>Education &amp; Recognition</h2>
+        </div>
+        <div class="edu">
+          <div class="edu__col reveal">
+            <h3 class="edu__label">Education</h3>
+            <div class="edu__item">
+              <h4>B.Sc. in Computer Science &amp; Engineering</h4>
+              <p class="edu__meta">Pabna University of Science and Technology · Pabna, Bangladesh</p>
+              <p class="edu__meta">2016 – 2022 · CGPA 3.44 / 4.00</p>
+            </div>
+          </div>
+          <div class="edu__col reveal">
+            <h3 class="edu__label">Awards</h3>
+            <div class="edu__item">
+              <h4>Performer of the Month 🏆</h4>
+              <p class="edu__meta">Softzino Technologies · Jul 2023</p>
+            </div>
+          </div>
+          <div class="edu__col reveal">
+            <h3 class="edu__label">Certifications</h3>
+            <div class="edu__item">
+              <h4>100 Days of SwiftUI</h4>
+              <p class="edu__meta">Hacking with Swift · Dec 2022</p>
+            </div>
+            <div class="edu__item">
+              <h4>Business Conduct & Global Compliance</h4>
+              <p class="edu__meta">Business Conduct for Non-Employees 2023</p>
+            </div>
+             <div class="edu__item">
+              <h4>Apple Global Training</h4>
+              <p class="edu__meta">Working with Apple 2026</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal">
+        <span class="section__num">06</span>
+        <h2>Let's build something great</h2>
+        <p>Open to iOS engineering opportunities. Reach out anytime.</p>
+        <a class="contact__email" href="mailto:masud.pust16@gmail.com">masud.pust16@gmail.com</a>
+        <div class="contact__actions">
+          <a href="Md_Masud_Rana_CV.pdf" download class="btn btn--primary btn--icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            Download CV
+          </a>
+        </div>
+        <div class="contact__links">
+          <a href="mailto:masud.pust16@gmail.com">Email</a>
+          <a href="tel:+8801872988258">+880 1872 988258</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://codeforces.com/" target="_blank" rel="noopener">Codeforces</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Md. Masud Rana</p>
+      <p>Designed &amp; built with Swift-like attention to detail.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
